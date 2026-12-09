@@ -15,5 +15,3 @@ The icons (`favicon.ico`, `favicon-256.png`, `apple-touch-icon.png`) are
     magick static/favicon-256.png -resize 180x180 static/apple-touch-icon.png
     magick static/favicon-256.png -define icon:auto-resize=48,32,16 static/favicon.ico
 
-`augustus_logo.svg` redraws the augustus.com favicon (48px at most) as a vector:
-the same #0031F5 square, at the same proportions, on white.
